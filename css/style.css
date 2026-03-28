@@ -1,0 +1,103 @@
+/* Reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background: #ff7043;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Navbar */
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: yellow;
+}
+
+/* Intro */
+.intro {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Recipe Cards (Flexbox) */
+.recipes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    border: 1px solid #ddd;
+    padding: 15px;
+    width: 200px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 5px 10px;
+    background: #ff7043;
+    color: white;
+    text-decoration: none;
+}
+
+.card a:hover {
+    background: #e64a19;
+}
+
+/* Recipe Page */
+.recipe-container {
+    padding: 20px;
+}
+
+.recipe-container img {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #333;
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    .recipes {
+        flex-direction: column;
+        align-items: center;
+    }
+}
