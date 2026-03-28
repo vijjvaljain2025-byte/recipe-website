@@ -4,12 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Delicious Recipes</title>
-    <link rel="stylesheet" href="">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <header>
-    <h1>🍲 Delicious Recipes</h1>
+    <h1>Delicious Recipes</h1>
     <nav>
         <ul>
             <li><a href="index.html">Home</a></li>
@@ -20,6 +21,10 @@
             <li><a href="recipe5.html">Salad</a></li>
         </ul>
     </nav>
+    <div class="search-bar">
+        <input type="text" placeholder="Search recipes...">
+        <button>Search</button>
+    </div>
 </header>
 
 <section class="intro">
@@ -27,18 +32,61 @@
     <p>Explore easy and tasty recipes you can cook at home!</p>
 </section>
 
+<section class="categories">
+    <h2>Categories</h2>
+    <div class="category-container">
+        <div class="category">🥦 Veg</div>
+        <div class="category">🍗 Non-Veg</div>
+        <div class="category">🍰 Desserts</div>
+    </div>
+</section>
+
 <section class="recipes">
     <div class="card">
-        <img src="images/pasta.jpg" alt="Pasta">
-        <h3>Pasta</h3>
-        <a href="recipe1.html">View Recipe</a>
+        <img src="images/pasta.jpg" alt="White Sauce Pasta">
+        <div class="card-content">
+            <h3>Pasta</h3>
+            <p>Easy Italian Pasta recipe</p>
+            <a href="recipe1.html">View</a>
+        </div>
     </div>
 
     <div class="card">
-        <img src="images/pizza.jpg" alt="Pizza">
-        <h3>Pizza</h3>
-        <a href="recipe2.html">View Recipe</a>
+        <img src="images/pizza.jpg" alt="Veg Cheese Pizza">
+        <div class="card-content">
+            <h3>Pizza</h3>
+            <p>Easy Veg Cheese Pizza recipe</p>
+            <a href="recipe2.html">View</a>
+        </div>
     </div>
+
+    <div class="card">
+        <img src="images/burger.jpg" alt="Veg Burger">
+        <div class="card-content">
+            <h3>Burger</h3>
+            <p>Easy Veg Burger recipe</p>
+            <a href="recipe3.html">View</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/cake.jpg" alt="Chocolate Cake">
+        <div class="card-content">
+            <h3>Cake</h3>
+            <p>Easy Chocolate Cake recipe</p>
+            <a href="recipe4.html">View</a>
+        </div>
+    </div>
+
+        <div class="card">
+        <img src="images/salad.jpg" alt="Healthy Veg Salad">
+        <div class="card-content">
+            <h3>Salad</h3>
+            <p>Easy Healthy Veg Salad recipe</p>
+            <a href="recipe5.html">View</a>
+        </div>
+    </div>
+
 </section>
 
 <footer>
