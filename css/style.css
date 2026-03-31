@@ -99,6 +99,37 @@ nav a:hover, nav a.active {
   color: #fff; 
 }
 
+/* Search */
+.search-wrap {
+  display: flex; 
+  align-items: center;
+  background: rgba(255,255,255,.1);
+  border: 1px solid rgba(255,255,255,.18);
+  border-radius: 30px; 
+  overflow: hidden;
+  transition: background .2s;
+}
+
+.search-wrap:focus-within {
+  background: rgba(255,255,255,.2);
+  border-color: var(--accent2);
+}
+
+.search-wrap input {
+  background: transparent; 
+  border: none; 
+  outline: none;
+  color: #fff; 
+  padding: 8px 14px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: .875rem; 
+  width: 190px;
+}
+
+.search-wrap input::placeholder { 
+  color: rgba(255,255,255,.5); 
+}
+
 
 /* HERO */
 .hero {
