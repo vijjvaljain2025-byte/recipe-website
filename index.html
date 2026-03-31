@@ -9,7 +9,6 @@
 </head>
 <body>
 
-<!-- HEADER -->
 <header>
   <div class="header-inner">
     <div class="logo">
@@ -24,12 +23,11 @@
   </div>
 </header>
 
-<!-- HERO -->
 <section class="hero">
   <div class="hero-content">
     <p class="hero-tag">Home-cooked goodness</p>
     <h1>Cook Something<br/><span>Delicious Today</span></h1>
-    <p class="hero-sub">Browse hundreds of easy recipes across Veg &amp; Desserts</p>
+    <p class="hero-sub">Browse easy recipes across Veg &amp; Desserts</p>
     <div class="hero-btns">
       <a href="veg.html" class="btn btn-primary">Explore Recipes</a>
       <a href="#categories" class="btn btn-outline">Browse Categories</a>
@@ -38,7 +36,6 @@
   <div class="hero-blob"></div>
 </section>
 
-<!-- CATEGORIES -->
 <section class="categories" id="categories">
   <h2 class="section-title">Browse by Category</h2>
   <div class="cat-grid">
@@ -55,27 +52,16 @@
   </div>
 </section>
 
-<!-- ALL RECIPES (Searchable) -->
 <section class="all-recipes" id="all-recipes">
   <div class="recipes-header">
     <h2 class="section-title">All Recipes</h2>
-    <div class="filter-tabs">
-      <button class="tab active" onclick="filterCategory('all', this)">All</button>
-      <button class="tab" onclick="filterCategory('veg', this)">🥦 Veg</button>
-      <button class="tab" onclick="filterCategory('dessert', this)">🍰 Dessert</button>
-    </div>
   </div>
-
-  <div class="no-results" id="noResults" style="display:none;">
-    <p>No recipes found. Try a different keyword!</p>
-  </div>
-
   <div class="cards-grid" id="cardsGrid">
 
     <!-- VEG -->
     <div class="card" data-category="veg" data-name="white sauce pasta">
       <div class="card-badge veg-badge">🥦 Veg</div>
-      <div class="card-img" style="background:linear-gradient(135deg,#e8f5e9,#c8e6c9)">🍝</div>
+      <div class="card-img"><img src="images/pasta.webp" alt="White Sauce Pasta"/></div>
       <div class="card-body">
         <h3>White Sauce Pasta</h3>
         <p>Creamy, cheesy Italian-style pasta</p>
@@ -86,7 +72,7 @@
 
     <div class="card" data-category="veg" data-name="veg cheese pizza">
       <div class="card-badge veg-badge">🥦 Veg</div>
-      <div class="card-img" style="background:linear-gradient(135deg,#fff3e0,#ffe0b2)">🍕</div>
+      <div class="card-img"><img src="images/pizza.jpg" alt="Veg Cheese Pizza"/></div>
       <div class="card-body">
         <h3>Veg Cheese Pizza</h3>
         <p>Loaded with colourful veggies &amp; cheese</p>
@@ -97,7 +83,7 @@
 
     <div class="card" data-category="veg" data-name="veg burger">
       <div class="card-badge veg-badge">🥦 Veg</div>
-      <div class="card-img" style="background:linear-gradient(135deg,#f3e5f5,#e1bee7)">🍔</div>
+      <div class="card-img"><img src="images/burger.jpg" alt="Veg Burger"/></div>
       <div class="card-body">
         <h3>Veg Burger</h3>
         <p>Crispy patty with fresh toppings</p>
@@ -108,7 +94,7 @@
 
     <div class="card" data-category="veg" data-name="paneer tikka">
       <div class="card-badge veg-badge">🥦 Veg</div>
-      <div class="card-img" style="background:linear-gradient(135deg,#fff8e1,#ffecb3)">🧀</div>
+      <div class="card-img"><img src="images/paneertikka.jpeg" alt="Paneer Tikka"/></div>
       <div class="card-body">
         <h3>Paneer Tikka</h3>
         <p>Smoky grilled paneer in spiced marinade</p>
@@ -119,7 +105,7 @@
 
     <div class="card" data-category="veg" data-name="dal tadka">
       <div class="card-badge veg-badge">🥦 Veg</div>
-      <div class="card-img" style="background:linear-gradient(135deg,#e8f5e9,#dcedc8)">🍲</div>
+      <div class="card-img"><img src="images/daltadka.jpeg" alt="Dal Tadka"/></div>
       <div class="card-body">
         <h3>Dal Tadka</h3>
         <p>Classic Indian lentil with smoky tempering</p>
@@ -130,7 +116,7 @@
 
     <div class="card" data-category="veg" data-name="healthy veg salad">
       <div class="card-badge veg-badge">🥦 Veg</div>
-      <div class="card-img" style="background:linear-gradient(135deg,#e0f2f1,#b2dfdb)">🥗</div>
+      <div class="card-img"><img src="images/salad.jpeg" alt="Healthy Veg Salad"/></div>
       <div class="card-body">
         <h3>Healthy Veg Salad</h3>
         <p>Fresh, crunchy &amp; light garden salad</p>
@@ -142,7 +128,7 @@
     <!-- DESSERTS -->
     <div class="card" data-category="dessert" data-name="chocolate cake">
       <div class="card-badge dessert-badge">🍰 Dessert</div>
-      <div class="card-img" style="background:linear-gradient(135deg,#efebe9,#d7ccc8)">🎂</div>
+      <div class="card-img"><img src="images/chocolatecake.jpeg" alt="Chocolate Cake"/></div>
       <div class="card-body">
         <h3>Chocolate Cake</h3>
         <p>Moist, rich &amp; deeply chocolatey</p>
@@ -153,7 +139,7 @@
 
     <div class="card" data-category="dessert" data-name="gulab jamun">
       <div class="card-badge dessert-badge">🍰 Dessert</div>
-      <div class="card-img" style="background:linear-gradient(135deg,#fce4ec,#f8bbd0)">🍡</div>
+      <div class="card-img"><img src="images/gulaabjamun.jpeg" alt="Gulab Jamun"/></div>
       <div class="card-body">
         <h3>Gulab Jamun</h3>
         <p>Soft milk-solid balls in rose syrup</p>
@@ -164,7 +150,7 @@
 
     <div class="card" data-category="dessert" data-name="mango kulfi">
       <div class="card-badge dessert-badge">🍰 Dessert</div>
-      <div class="card-img" style="background:linear-gradient(135deg,#fff9c4,#fff176)">🥭</div>
+      <div class="card-img"><img src="images/mangokulfi.jpeg" alt="Mango Kulfi"/></div>
       <div class="card-body">
         <h3>Mango Kulfi</h3>
         <p>Creamy Indian-style mango ice cream</p>
@@ -175,7 +161,7 @@
 
     <div class="card" data-category="dessert" data-name="rasgulla">
       <div class="card-badge dessert-badge">🍰 Dessert</div>
-      <div class="card-img" style="background:linear-gradient(135deg,#e8f5e9,#c8e6c9)">🫙</div>
+      <div class="card-img"><img src="images/rasgulla.jpg" alt="Rasgulla"/></div>
       <div class="card-body">
         <h3>Rasgulla</h3>
         <p>Soft cottage cheese balls in light syrup</p>
@@ -186,7 +172,7 @@
 
     <div class="card" data-category="dessert" data-name="brownie">
       <div class="card-badge dessert-badge">🍰 Dessert</div>
-      <div class="card-img" style="background:linear-gradient(135deg,#d7ccc8,#bcaaa4)">🍫</div>
+      <div class="card-img"><img src="images/fudgybrownie.jpeg" alt="Fudgy Brownie"/></div>
       <div class="card-body">
         <h3>Fudgy Brownie</h3>
         <p>Dense, gooey chocolate brownies</p>
@@ -197,7 +183,7 @@
 
     <div class="card" data-category="dessert" data-name="kheer rice pudding">
       <div class="card-badge dessert-badge">🍰 Dessert</div>
-      <div class="card-img" style="background:linear-gradient(135deg,#ede7f6,#d1c4e9)">🥛</div>
+      <div class="card-img"><img src="images/kheer.jpg" alt="Kheer"/></div>
       <div class="card-body">
         <h3>Kheer</h3>
         <p>Classic Indian rice pudding with cardamom</p>
@@ -205,8 +191,8 @@
         <a href="r-kheer.html" class="btn-view">View Recipe →</a>
       </div>
     </div>
+  </div>
 
-  </div><!-- end cards-grid -->
 </section>
 
 <footer>
